@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GDG Club — Events | Super Mario Edition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Press+Start+2P&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <section id="events" class="gdg-events-section" aria-labelledby="events-heading">
+    <!-- Decorative pixel clouds -->
+    <div class="sky-decor" aria-hidden="true">
+      <div class="pixel-cloud cloud-1"></div>
+      <div class="pixel-cloud cloud-2"></div>
+    </div>
+
+    <div class="events-container">
+      <!-- Section Header -->
+      <header class="events-header">
+        <div class="gdg-pill">
+          <span class="gdg-dots" aria-hidden="true">
+            <i class="dot-blue"></i>
+            <i class="dot-red"></i>
+            <i class="dot-yellow"></i>
+            <i class="dot-green"></i>
+          </span>
+          <span>GDG ON CAMPUS • WORLD 1-1</span>
+        </div>
+
+        <h2 id="events-heading" class="events-title">
+          <span class="coin-icon" aria-hidden="true"></span>
+          QUEST LOG: EVENTS
+        </h2>
+
+        <p class="events-subtitle">
+          Level up your developer skills with workshops, hackathons, and tech talks.
+          Pick a quest below to join the adventure!
+        </p>
+
+        <!-- Filter Controls -->
+        <div class="events-controls" role="region" aria-label="Filter events">
+          <div class="status-tabs" role="tablist" aria-label="Event status">
+            <button class="tab-btn active" role="tab" aria-selected="true" data-status="all">
+              All Quests
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-status="Upcoming">
+              Upcoming
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-status="Completed">
+              Completed
+            </button>
+          </div>
+
+          <div class="category-filter">
+            <label for="category-select" class="sr-only">Filter by category</label>
+            <select id="category-select" class="pixel-select">
+              <option value="all">All Categories</option>
+            </select>
+          </div>
+        </div>
+      </header>
+
+      <!-- Reusable Event Cards Grid -->
+      <div id="events-grid" class="events-grid" role="list"></div>
+
+      <!-- Empty State -->
+      <div id="events-empty" class="events-empty" hidden>
+        <p class="empty-pixel-text">NO QUESTS FOUND IN THIS WORLD!</p>
+        <button id="reset-filters-btn" class="mario-btn mario-btn-primary" type="button">
+          Reset Filters
+        </button>
+      </div>
+    </div>
+
+    <!-- Mario Ground / Brick Border -->
+    <div class="mario-ground" aria-hidden="true"></div>
+  </section>
+
+  <script src="events-data.js"></script>
+  <script src="events.js"></script>
+</body>
+</html>
